@@ -1,4 +1,4 @@
-# Laravel 12 Livewire 紀錄使用者認證細節並寄送新裝置通知
+# Laravel 13 Livewire 紀錄使用者認證細節並寄送新裝置通知
 
 引入 rappasoft 的 laravel-authentication-log 套件來擴增紀錄使用者認證細節並寄送新裝置通知，用於追蹤使用者認證資訊，例如登入/登出時間、IP、瀏覽器、位置等，並通過郵件、slack 或簡訊寄送新設備和登入失敗的通知。
 
@@ -36,5 +36,5 @@ $ npm run build
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/7cFWmqB.png)
+![](https://i.imgur.com/rQgeCAG.png)
 > 紀錄使用者認證資訊
